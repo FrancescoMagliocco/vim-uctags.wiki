@@ -1,1 +1,1 @@
-[Home](vim-uctags/wiki)
+- [Home](https://github.com/FrancescoMagliocco/vim-uctags/wiki)
