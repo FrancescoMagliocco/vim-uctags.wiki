@@ -41,7 +41,7 @@ A lot of the links and reference in this wiki wont work.  In time I will have th
   - [g:uctags\_skip\_kind\_for](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_skip_kind_for)
   - [g:uctags\_kind\_to\_hlg](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_kind_to_hlg)
   - [g:uctags\_match\_map](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_match_map)
-  - [g:uctags\_args](https://github.com/FrancescoMagliocco/vim-uctags/wiki/guctags-args)
+  - [g:uctags\_args](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_args)
   - [g:uctags\_hl\_group\_map](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_hl_group_map)
   - [g:uctags\_lang\_map](https://github.com/FrancescoMagliocco/vim-uctags/wiki/g:uctags_lang_map)
 
