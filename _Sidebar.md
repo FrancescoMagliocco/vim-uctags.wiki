@@ -18,7 +18,7 @@
   - [include directive](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-directive)
   - [include file](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-file)
   - [include Syn File](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-syn-file)
-- [Global Options]((https://github.com/FrancescoMagliocco/vim-uctags/wiki/Global-Options)
+- [Global Options](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Global-Options)
   - [g:uctags\_executable](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#guctags-executable)
   - [g:uctags\_tags\_file](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#guctags)
   - [g:uctags\_pre\_args](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#guctags)
