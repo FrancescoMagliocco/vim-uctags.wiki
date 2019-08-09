@@ -21,8 +21,8 @@ Some features still need to be implemented and some are just a thought.  The
 list of features you're about to see is not the full list, and there will be for
 sure some features left out or forgotten.
 
-[Syn Files](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Syn-Files)
-[Smart Syn](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Smart-Syn)
+[Syn Files](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Syn-Files)  
+[Smart Syn](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Smart-Syn)  
 [Smart Syntax Files](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Smart-Syntax-Files)
 
 ### Recognizes Header Guards
