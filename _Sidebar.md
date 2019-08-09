@@ -1,5 +1,7 @@
 - [Home](https://github.com/FrancescoMagliocco/vim-uctags/wiki)
 - [Requirements](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Requirements)
+  - [apt-get](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Requirements#apt-get)
+  - [pacman](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Requirements#pacman)
 - [Definitions](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions)
   - [source file](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#source-file)
   - [source Syn File](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#source-syn-file)
