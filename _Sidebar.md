@@ -1,3 +1,8 @@
 - [Home](https://github.com/FrancescoMagliocco/vim-uctags/wiki)
+- [Requirements](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Requirements)
 - [Definitions](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions)
   - [source file](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#source-file)
+  - [source Syn File](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#source-syn-file)
+  - [include directive](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-directive)
+  - [include file](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-file)
+  - [include Syn File](https://github.com/FrancescoMagliocco/vim-uctags/wiki/Definitions#include-syn-file)
